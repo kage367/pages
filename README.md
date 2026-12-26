@@ -20,6 +20,10 @@ watchpic/
   index.html          Watch Pic の紹介ページ（App Store の「サポートURL」）
   privacy.html        Watch Pic のプライバシーポリシー（App Store の「プライバシーポリシーURL」）
   icon.png            アプリアイコン（watch_pic リポジトリの iPhone 用 AppIcon.png を 256px に縮小）
+sukusuku/
+  index.html          すくすくの紹介ページ（App Store の「サポートURL」。アプリの設定からも開く）
+  privacy.html        すくすくのプライバシーポリシー（App Store の「プライバシーポリシーURL」。アプリの設定からも開く）
+  icon.png            アプリアイコン（sukusuku リポジトリの AppIcon.png を 256px に縮小）
 ```
 
 | ページ | URL |
@@ -31,6 +35,8 @@ watchpic/
 | レシリピのプライバシーポリシー | https://kage367.github.io/pages/reshiripi/privacy.html |
 | Watch Pic | https://kage367.github.io/pages/watchpic/ |
 | Watch Pic のプライバシーポリシー | https://kage367.github.io/pages/watchpic/privacy.html |
+| すくすく | https://kage367.github.io/pages/sukusuku/ |
+| すくすくのプライバシーポリシー | https://kage367.github.io/pages/sukusuku/privacy.html |
 
 ## 公開のしかた
 
@@ -52,3 +58,4 @@ watchpic/
 - ポリシーの内容を変えたら、ページ内の「最終更新日」も更新する
 - `reshiripi/` の URL はアプリ本体(my_recipe の `AppInfo.supportURL`)にも埋め込んでいる。
   フォルダ名を変えるとアプリ内のリンクとサイトへの名乗りの連絡先が切れる
+- `sukusuku/` の 2 つの URL もアプリ本体（sukusuku の `AppLinks`）に埋め込んでいる。フォルダ名・ファイル名を変えない
